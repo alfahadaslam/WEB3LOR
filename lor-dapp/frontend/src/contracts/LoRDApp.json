@@ -1,0 +1,21 @@
+{
+  "address": "0x71C7656EC7ab88b098defB751B7401B5f6d8976F",
+  "abi": [
+    "constructor()",
+    "event ApproverStatusChanged(address indexed approver, bool isAuthorized)",
+    "event RecommendationApproved(uint256 indexed studentId, address indexed approvedBy, string ipfsHash, uint256 timestamp)",
+    "event RecommendationRequested(uint256 indexed studentId, address indexed requestedBy, uint256 timestamp)",
+    "event StudentAdded(uint256 indexed studentId, string name, string course, address indexed studentAddress)",
+    "function addStudent(string _name, string _course, string _email) returns (uint256)",
+    "function approveRecommendation(uint256 _studentId)",
+    "function approveRecommendationWithIPFS(uint256 _studentId, string _ipfsHash)",
+    "function authorizeApprover(address _approver)",
+    "function authorizedApprovers(address) view returns (bool)",
+    "function deauthorizeApprover(address _approver)",
+    "function getStudent(uint256 _studentId) view returns (uint256 id, string name, string course, string email, address studentAddress, uint8 status, string ipfsHash, uint256 createdAt, uint256 statusUpdatedAt)",
+    "function isApprover(address _user) view returns (bool)",
+    "function owner() view returns (address)",
+    "function requestRecommendation(uint256 _studentId)",
+    "function studentCount() view returns (uint256)"
+  ]
+}
